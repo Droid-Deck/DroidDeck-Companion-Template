@@ -1,12 +1,12 @@
-# DroidDeck companions
+# DroidDeck companion template
 
-Bottom-screen companion packages for DroidDeck on dual-screen handhelds (AYN Thor, Retroid Pocket Duo).
+Start a bottom-screen companion package for DroidDeck on dual-screen handhelds (AYN Thor, Retroid Pocket Duo). Use this repository as a template, or copy `template/` into your own.
 
 A companion package (`.ddcompanion`) is a zip that runs inside DroidDeck: a web page drawn in the bottom screen's Companion panel, plus the files and launch changes the game-side mod needs. Players import it, flip a switch on the game, and play. No separate app, no Steam launch options.
 
-The format is specified in DroidDeck's [`docs/development/bottom-screen-companion-api.md`](https://github.com/Droid-Deck/DroidDeck/blob/main/docs/development/bottom-screen-companion-api.md#companion-packages).
+The format is specified in DroidDeck's [`docs/development/bottom-screen-companion-api.md`](https://github.com/Droid-Deck/DroidDeck/blob/feat/companion-packages/docs/development/bottom-screen-companion-api.md#companion-packages) (on the `feat/companion-packages` branch until it merges).
 
-## Packages
+## Example packages
 
 | Package | Game | Mod |
 | --- | --- | --- |
