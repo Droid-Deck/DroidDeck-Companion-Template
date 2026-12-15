@@ -17,6 +17,6 @@ A companion package (`.ddcompanion`) is a zip that runs inside DroidDeck: a web 
 6. Try it on a device with DroidDeck's debugging tools on: `droiddeckctl companion push packages/<your-id> --app <steam appid>`. `chrome://inspect` shows the page's console.
 7. Zip it (`python tools/pack.py packages/<your-id>`), attach the `.ddcompanion` to a tagged release, and send a pull request to [DroidDeck-Companions](https://github.com/Droid-Deck/DroidDeck-Companions/blob/main/CONTRIBUTING.md) to list it.
 
-[`AGENTS.md`](AGENTS.md) has the same steps for coding agents, so "make a companion for <game>" works in Claude Code or Codex from this folder. For complete examples, read the packages in DroidDeck-Companions: Isaac Duo uses an existing mod over a listening link; Source Console uses a game's own console port with no mod at all.
+[`AGENTS.md`](AGENTS.md) has the same steps for coding agents, so "make a companion for <game>" works in Claude Code or Codex from this folder. For complete examples, read the packages in DroidDeck-Companions: Isaac Duo uses an existing mod over a listening link; Source Console uses a game's own console port with no mod at all; Stardew Dual Screen connects to an existing WebSocket mod and installs SMAPI and the mod from their releases; Thor Pip-Boy (Fallout 4) and Skyrim Dual Screen subscribe to script-extender plugins and tell the player which loader files are missing. Each of the last three has a `preview/mock_*.py` that plays the mod's side.
 
 MIT licensed.
